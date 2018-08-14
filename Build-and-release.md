@@ -11,7 +11,3 @@ For making releases use:
 ```
 mvn release:prepare -Darguments="-Dgpg.skip=true"
 ```
-
-# License
-
-This project is licensed under the AGPL license.
